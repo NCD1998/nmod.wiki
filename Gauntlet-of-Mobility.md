@@ -1,4 +1,5 @@
-# Gauntlet of Mobility
+# Gauntlet of Mobility  
+
 This is a craftable Item, in the future it will also spawn in loot chests.  
 It does not break, Its durability bar represents its cooldown.  
 Each ability adds to its cooldown.
