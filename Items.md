@@ -77,7 +77,7 @@ Projectile Items
 ***
 Magic Equipables 
 * Starlight Ring
-* Gauntlet of Mobility
+* [Gauntlet of Mobility](https://github.com/NCD1998/nmod/wiki/Gauntlet-of-Mobility)
 
 ***
 Spell Papers
