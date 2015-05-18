@@ -78,3 +78,12 @@ Projectile Items
 Magic Equipables 
 * Starlight Ring
 * Gauntlet of Mobility
+
+***
+Spell Papers
+* Nether Rift
+* Ender Rift 
+* Death Beam
+* Dragon Soul
+* Escape to Overworld
+* Sniper Veil
