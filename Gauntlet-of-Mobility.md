@@ -19,6 +19,13 @@ Swap- Swap Locations with a target entity. Cooldown Usage: 20% Range: 200
 Attack:  
 Shadowstep Cooldown Usage: 15%  
 ***
+## Crafting  
+This Item is crafted in a crafting table with the following recipe:  
+PVP  
+LEL  
+LLL  
+Where P is an Ender Pearl, V is a fully charged Void Crystal, L is Leather, and E is a fully charged Ender Crystal.  
+This Item has a chance to explode if you do not have a Book of Void Knowledge in your inventory when it is crafted.
 ## Tips  
 * Recharge rate is .5% per second with no lag.
 * Aim at the ground below the entity you want to shadowstep to or swap positions with.
